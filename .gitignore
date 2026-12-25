@@ -1,0 +1,9 @@
+/target
+*.log
+*.kv
+.DS_Store
+.done
+.published
+.env
+target/
+__pycache__/
